@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUGAS1_ASDOS_PW_G</title>
+</head>
+<body>
+    <h2>Form Nilai Mahasiswa</h2>
+    <form action="#" method="post">
+        
+
+        <label for="nama">Nama Mahasiswa:</label><br>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required><br><br>
+        
+
+        <label for="nim">NIM:</label><br>
+        <input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required><br><br>
+        
+
+        <label for="matkul">Mata Kuliah:</label><br>
+        <select id="matkul" name="matkul" required>
+            <option value="">-- Pilih Mata Kuliah --</option>
+            <option value="pemrograman">Pemrograman</option>
+            <option value="basisdata">Basis Data</option>
+            <option value="jarkom">Jaringan Komputer</option>
+            <option value="sistemoperasi">Sistem Operasi</option>
+            <option value="ai">Kecerdasan Buatan</option>
+            <option value="pweb">Pemrograman Web</option>
+        </select><br><br>
+        
+ 
+        <label for="tugas">Nilai Tugas:</label><br>
+        <input type="number" id="tugas" name="tugas" min="0" max="100" placeholder="0 - 100" required><br><br>
+        
+        <label for="quiz">Nilai Quiz:</label><br>
+        <input type="number" id="quiz" name="quiz" min="0" max="100" placeholder="0 - 100" required><br><br>
+        
+        <label for="tts">Nilai TTS:</label><br>
+        <input type="number" id="tts" name="tts" min="0" max="100" placeholder="0 - 100" required><br><br>
+        
+        <label for="tr">Nilai TR:</label><br>
+        <input type="number" id="tr" name="tr" min="0" max="100" placeholder="0 - 100" required><br><br>
+        
+     
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
